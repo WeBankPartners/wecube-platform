@@ -1,4 +1,4 @@
-FROM nginx:1.23.1
+FROM public-mirror.nysupport.wiki:8443/wecube/nginx:1.23.1
 LABEL maintainer="Webank CTB Team"
 RUN mkdir -p /root/app/ui-resources
 # RUN mkdir -p /root/wecube-docs
