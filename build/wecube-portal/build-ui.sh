@@ -16,7 +16,7 @@ elif [[ -d node_modules ]] && npm ls --depth=0 --silent >/dev/null 2>&1; then
     printf '%s\n' "$dependency_hash" > "$dependency_marker"
     echo "existing node_modules validated; reusing it"
 else
-    npm install --no-package-lock
+    npm install --no-package-lock --force
     printf '%s\n' "$dependency_hash" > "$dependency_marker"
 fi
 npm run build
