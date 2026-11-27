@@ -1,4 +1,4 @@
-FROM public-mirror.nysupport.wiki:8443/wecube/alpine-bash:v1.1
+FROM ccr.ccs.tencentyun.com/webankpartners/alpine-bash:v1.1
 LABEL maintainer = "Webank CTB Team"
 
 ENV BASE_HOME=/app/platform-gateway
